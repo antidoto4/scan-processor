@@ -1,0 +1,8 @@
+opencv-python
+numpy
+pikepdf
+Pillow
+scikit-image
+PyMuPDF
+pytesseract
+psutil  # optional: Pause and CPU priority
